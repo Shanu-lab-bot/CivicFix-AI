@@ -30,3 +30,4 @@ CivicFix-AI/
 1. Extract `CivicFix-AI.zip`.
 2. Open `CivicFix-AI/index.html` in any modern web browser.
 3. Use the **1-Click Demo Access** buttons on `login.html` to test both the **Citizen Portal** (`citizen@civicfix.ai`) and **Municipal Authority Console** (`admin@civicfix.ai`).
+"# CivicFix-AI" 
